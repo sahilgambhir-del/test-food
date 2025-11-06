@@ -1,0 +1,94 @@
+{
+  "repo_notes": [
+    {
+      "content": "100g steak contains 50g protien and 10g carbs"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "Introduce the test-food repository, explaining its purpose as a nutritional data definition source and its role as a foundational data layer",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Food Items Data Schema",
+      "purpose": "Document the structure and schema of the food_items.md file, including the table format, column definitions, and data types",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Table Structure and Columns",
+      "purpose": "Detail each column in the food items table (Food, Quantity, Protein, Carbs), explaining their purpose, format, and units of measurement",
+      "parent": "Food Items Data Schema",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Current Food Item Entries",
+      "purpose": "Document the existing food items defined in the data file (Steak, Dal Chawal), providing details about their nutritional profiles",
+      "parent": "Food Items Data Schema",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Data Consumption Guide",
+      "purpose": "Explain how external systems and applications should consume and utilize the food items data",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Parsing the Markdown Table",
+      "purpose": "Provide guidance on parsing the markdown table format, including recommended libraries and approaches for different programming languages",
+      "parent": "Data Consumption Guide",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Integration Patterns",
+      "purpose": "Document potential integration patterns and use cases, such as nutritional calculators, meal planners, and dietary tracking applications",
+      "parent": "Data Consumption Guide",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Conceptual Data Model",
+      "purpose": "Describe the object-oriented information model that would be derived from the food items data, including FoodItem, Quantity, and MacroNutrients classes",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    },
+    {
+      "title": "Data Maintenance and Extension",
+      "purpose": "Explain how to add new food items, update existing entries, and potential future enhancements to the schema (e.g., adding fats, calories, micronutrients)",
+      "page_notes": [
+        {
+          "content": "100g steak contains 50g protien and 10g carbs"
+        }
+      ]
+    }
+  ]
+}
